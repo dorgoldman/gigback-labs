@@ -272,7 +272,8 @@ footer a:hover{color:var(--text)}
 .article-body h3{margin:28px 0 10px;font-size:1.08rem}
 .article-body ul,.article-body ol{margin:0 0 20px;padding-inline-start:22px;color:var(--text)}
 .article-body li{margin-bottom:8px;font-size:1.02rem}
-.article-body table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:.92rem}
+.article-body .table-scroll{overflow-x:auto;max-width:100%;margin:8px 0 24px}
+.article-body table{min-width:480px;width:100%;margin:0;border-collapse:collapse;font-size:.92rem}
 .article-body th,.article-body td{border:1px solid var(--border);padding:10px 12px;text-align:right}
 .article-body th{background:var(--iris-light);color:var(--iris-dark)}
 .article-body a{color:var(--iris-dark);text-decoration:none;font-weight:600}
